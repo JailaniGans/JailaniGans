@@ -7,7 +7,7 @@
 
 ---
 
-## 👋 About Me
+##  About Me
 
 I'm a developer interested in building software and understanding how things work beneath the abstractions.
 
@@ -114,9 +114,9 @@ Small tools designed to solve practical problems.
 
 ---
 
-## 📈 Contribution Activity
+## 🔥 GitHub Streak
 
-![JailaniGans Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=JailaniGans&theme=github-compact&hide_border=true&area=true&custom_title=JailaniGans%20Contribution%20Graph)
+![GitHub Streak](https://streak-stats.demolab.com?user=JailaniGans&theme=github-dark-blue&hide_border=true)
 
 ---
 
