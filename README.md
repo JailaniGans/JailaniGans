@@ -66,6 +66,7 @@ I enjoy projects where I can go beyond simply using a framework and understand t
 ## 🚀 Featured Project
 
 ### [Vulkana](https://github.com/JailaniGans/Vulkana)
+### [Artemis](https://github.com/JailaniGans/artemis)
 
 [![Vulkana](https://github-readme-stats.vercel.app/api/pin/?username=JailaniGans&repo=Vulkana&theme=github_dark&hide_border=true)](https://github.com/JailaniGans/Vulkana)
 
