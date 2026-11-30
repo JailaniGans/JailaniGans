@@ -15,24 +15,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 01 — About
-
-Halo, saya Jailani. I'm a self-taught developer from Jambi, Indonesia. I study Political Science at Universitas Jambi, and most of my free hours go into understanding how software really works once the framework is taken away.
-
-> Small, sharp tools. Readable systems. Projects that teach me something I can't unlearn.
-
-<table>
-  <tr><td width="130"><sub><b>BASED IN</b></sub></td><td>Jambi, Indonesia</td></tr>
-  <tr><td><sub><b>STUDYING</b></sub></td><td>Political Science, Universitas Jambi</td></tr>
-  <tr><td><sub><b>BUILDING</b></sub></td><td>Vulkana (a Vulkan 1.3 engine, C++17) and Artemis (a Rust recon CLI)</td></tr>
-  <tr><td><sub><b>LEARNING</b></sub></td><td>GPU-driven rendering and Rust systems design</td></tr>
-  <tr><td><sub><b>OFF-SCREEN</b></sub></td><td>Jambi batik and local culture. I built an AR app around it.</td></tr>
-  <tr><td><sub><b>SPEAKS</b></sub></td><td>Bahasa Indonesia, English</td></tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 02 — Selected work
+## 01 — Selected work
 
 <table>
   <tr>
@@ -94,7 +77,7 @@ class MyGame : public Vulkana::Application {
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 03 — Toolbox
+## 02 — Toolbox
 
 <img src="assets/skills.svg" width="100%" alt="Toolbox. Graphics: Vulkan 1.3, Vulk, VMA, GLSL, OpenGL, WebAssembly, EnTT, GLFW, GLM. Systems: C++17, Rust, Python, Go, CMake, Linux, Docker, Git, SQLite. Security: web reconnaissance, endpoint discovery, hidden-parameter probing, scope rules, rate limits. Web and apps: React, Node.js, TypeScript, JavaScript, Flutter, Dart, Unity, Roblox, Kotlin." />
 
@@ -102,7 +85,7 @@ class MyGame : public Vulkana::Application {
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 04 — Live stats
+## 03 — Live stats
 
 <!-- Best-effort external widgets; the page reads well with every widget missing.
      One host per widget, named in the comment above each, so it can be swapped
@@ -141,7 +124,7 @@ class MyGame : public Vulkana::Application {
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 05 — Now
+## 04 — Now
 
 - Building Vulkana, a Vulkan engine from scratch: ECS, voxel rendering, minimal boilerplate.
 - Shipping Artemis, a reconnaissance CLI that stays inside the scope you give it.
@@ -150,7 +133,7 @@ class MyGame : public Vulkana::Application {
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 06 — Playground
+## 05 — Playground
 
 Every day the snake eats my contribution graph. Keep committing to feed it.
 
