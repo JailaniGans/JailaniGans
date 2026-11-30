@@ -109,11 +109,6 @@ class MyGame : public Vulkana::Application {
   <img src="https://streak-stats.demolab.com/?user=JailaniGans&background=0d1030&border=4a3f2a&stroke=4a3f2a&ring=d9a441&fire=c8553d&currStreakNum=f4ead5&sideNums=f4ead5&currStreakLabel=d9a441&sideLabels=cfc7b4&dates=8f93b8" width="100%" alt="Contribution streak for JailaniGans: current streak, longest streak and total contributions" />
 </div>
 
-<div align="center">
-  <!-- Host: github-profile-trophy.vercel.app -->
-  <img src="https://github-profile-trophy.vercel.app/?username=JailaniGans&theme=nord&no-bg=true&no-frame=true" width="100%" alt="GitHub profile trophies for JailaniGans" />
-</div>
-
 <!-- Badges: shields.io, style=flat-square, labelColor=0d1030 -->
 <div align="center">
   <img src="https://img.shields.io/github/followers/JailaniGans?style=flat-square&labelColor=0d1030&color=d9a441" alt="GitHub followers" />
