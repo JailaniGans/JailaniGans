@@ -26,7 +26,7 @@ Description of your project.
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JailaniGans&show_icons=true&theme=dark)
 
 ## 📫 Contact
 - Email: anakbaik35729@gmail.com
